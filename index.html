@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Brand Izini</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.cdnfonts.com/css/pp-neue-montreal" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="min-h-[80px] bg-red-100 flex flex-row justify-between items-center">
+
+<!--logo-->
+ <div class="flex flex-row p-2">
+       <i class="fa-solid fa-star mt-3 ml-3 text-3xl text-red-700"></i>
+        <h1 class="text-4xl font-bold mt-6 text-red-700 " style="font-family: Cinzel Decorative;">Izini</h1>
+        
+  </div>
+<!--nav bar-->
+<div class="flex items-center">
+    <div id="menu" class="hidden md:flex flex-row font-bold text-black text-2xl  md:gap-10  md:mt-4 md:p-2 " style="font-family: neue-montreal;">
+       <div  class="hover:text-red-700 cursor-pointer  active:scale-95 transition">Home</div>
+       <div  class="hover:text-red-700 cursor-pointer active:scale-95 transition">New Arrivals</div>
+       <div class="hover:text-red-700 cursor-pointer  active:scale-95 transition">Women</div>
+       <div class="hover:text-red-700 cursor-pointer  active:scale-95 transition">Men</div>
+       <div class="hover:text-red-700 cursor-pointer  active:scale-95 transition">Kids</div>
+        <div class="hover:text-red-700 cursor-pointer  active:scale-95 transition">Contact Us</div>
+</div>
+</div>
+ <!--icons-->   
+<div class="flex items-center gap-2 md:gap-6 mr-4 md:mr-8 mt-4">
+  <i class="fa fa-search text-2xl cursor-pointer  active:scale-95 transition " aria-hidden="true"></i>
+  <i class="fa fa-shopping-cart  text-2xl  cursor-pointer  active:scale-95 transition" aria-hidden="true"></i>
+
+  <!--Hamburger Button-->
+    <div class="md:hidden">
+    <button id="ham-button" class="text-3xl font-bold text-red-700 m-2">
+       <i id="icon"  class="fa-solid fa-bars" ></i>  
+    </button>
+    </div>
+</div>
+
+</nav>
+<!--Mobile-menu-->
+
+<div id="mbmenu" class="hidden md:hidden flex flex-col gap-4 justify-center items-center bg-red-100">
+    <div class="mt-10 text-xl font-semibold  hover:text-red-700 cursor-pointer active:scale-95 transition">Home</div>
+      <div class="text-xl font-semibold hover:text-red-700 cursor-pointer active:scale-95 transition">New Arrivals</div>
+      <div class="text-xl font-semibold hover:text-red-700 cursor-pointer active:scale-95 transition">Women</div>
+      <div class="text-xl font-semibold hover:text-red-700 cursor-pointer active:scale-95 transition">Men</div>
+      <div class="text-xl font-semibold hover:text-red-700 cursor-pointer active:scale-95 transition">Kids</div>
+      <div class="text-xl font-semibold hover:text-red-700 cursor-pointer active:scale-95 transition">Contact Us</div>
+</div>
+
+
+
+<!--Hero content-->
+  <section class="min-h-[100vh] bg-red-100 ">
+    <div class="flex flex-row">
+<div>
+<div class=" flex flex-col">
+    <p class="text-4xl md:text-6xl font-bold mx-2 md:mx-32 mt-32 md:mt-40" style="font-family:Cinzel Decorative ;"> Brand New <br> Collection</p>
+    <p class="text-md md:text-xl mx-2 md:mx-32 mt-2" style="font-family: neue-montreal;">Discover our brand new collection featuring carefully crafted styles that combine comfort,and modern design.
+      <br> Find the perfect pieces to refresh your wardrobe and express your unique personality.</p>
+</div>
+<div class="flex flex-row gap-10 md:gap-28 mx-2  md:mx-32 mt-8">
+     <div class="font-semibold" style="font-family: Cinzel Decorative;">High Quality</div>
+     <div class="font-semibold" style="font-family: Cinzel Decorative;">Premium Style</div>
+     <div class="font-semibold" style="font-family: Cinzel Decorative;">Modern Elegance</div>
+</div>
+
+<div>
+  <button class="bg-red-700 text-white rounded-full ml-2 md:ml-32 mt-10 px-10 py-2 font-bold hover:text-black hover:bg-red-400 hover:font-bold active:scale-95 transition transition-all duration-300 hover:translate-x-5" style="font-family:neue-montreal ;">Explore Now</button>
+</div>
+</div>
+<div>
+<!--image-->
+  <img src="img1.png" alt="model image" class="h-[300px] md:h-[600px] mt-32 md:mt-8 mr-20">
+</div>
+</div>
+  </section>
+       
+  
+
+
+<!--About section for medium screens and above-->
+  <section class="hidden md:block min-h-[40vh] bg-black">
+
+<div class="flex flex-row justify-between text-center">
+  <div>
+    <i class="fa-solid fa-credit-card  ml-3 mt-20 text-2xl text-white"></i>
+    <p class="text-white mt-2" style="font-family: neue-montreal;">Secure Payment</p>
+    <p class="text-white text-sm" style="font-family: neue-montreal;">Your payment information is always <br>protected with safe and encrypted transactions.</p>
+  </div>
+  <div>
+    <i class="fa-solid fa-truck  ml-3 mt-20 text-2xl text-white"></i>
+    <p class="text-white mt-2" style="font-family: neue-montreal;">Free Delivery</p>
+    <p class="text-white  text-sm" style="font-family: neue-montreal;">Enjoy free shipping on all orders<br> with fast and reliable delivery to your doorstep.</p>
+  </div>
+  <div>
+    <i class="fa-solid fa-retweet  ml-3 mt-20 text-2xl text-white"></i>
+    <p class="text-white mt-2" style="font-family: neue-montreal;">Easy Returns</p>
+    <p class="text-white  text-sm" style="font-family: neue-montreal;">Return or exchange your items easily <br>with our simple and hassle-free process.</p>
+  </div>
+  <div>
+    <i class="fa-solid fa-headphones  ml-3 mt-20 text-2xl text-white"></i>
+    <p class="text-white mt-2" style="font-family: neue-montreal;">24/7 Support</p>
+    <p class="text-white  text-sm" style="font-family: neue-montreal;">Our support team is available anytime <br> to help you with your questions and needs.</p>
+  </div>
+</div>
+
+  </section>
+
+<!--About section for small screens-->
+    <section class="md:hidden min-h-[40vh] bg-black">
+      <div class="flex flex-col gap-10">
+
+<div class="flex flex-row justify-center gap-20 mt-6 text-center">
+  <div>
+    <i class="fa-solid fa-credit-card  ml-3  text-2xl text-white"></i>
+    <p class="text-white mt-2" style="font-family: neue-montreal;">Secure Payment</p>
+    <p class="hidden md:block text-sm" style="font-family: neue-montreal;">Your payment information is always <br>protected with safe and encrypted transactions.</p>
+  </div>
+  <div>
+    <i class="fa-solid fa-truck  ml-3  text-2xl text-white"></i>
+    <p class="text-white mt-2" style="font-family: neue-montreal;">Free Delivery</p>
+    <p class="hidden md:block  text-white  text-sm" style="font-family: neue-montreal;">Enjoy free shipping on all orders<br> with fast and reliable delivery to your doorstep.</p>
+  </div>
+</div>
+<div class="flex flex-row  justify-center gap-20  text-center" >
+  <div>
+    <i class="fa-solid fa-retweet  ml-3 text-2xl text-white"></i>
+    <p class="text-white mt-2" style="font-family: neue-montreal;">Easy Returns</p>
+    <p class="hidden md:block  text-white  text-sm" style="font-family: neue-montreal;">Return or exchange your items easily <br>with our simple and hassle-free process.</p>
+  </div>
+  <div>
+    <i class="fa-solid fa-headphones  ml-3 text-2xl text-white"></i>
+    <p class="text-white mt-2" style="font-family: neue-montreal;">24/7 Support</p>
+    <p class="hidden md:block  text-white  text-sm" style="font-family: neue-montreal;">Our support team is available anytime <br> to help you with your questions and needs.</p>
+  </div>
+</div>
+</div>
+  </section>
+
+
+<!--section for cards-->
+  <section class="min-h-[160vh] bg-white">
+  <div class="flex flex-col gap-4">
+<div>
+  <div>
+    <p class="mt-10 ml-10" style="font-family: neue-montreal;">Discover New Arrivals</p>
+    <div class="flex flex-row justify-between items-center mt-2">
+    <p  class="text-3xl font-bold ml-10" style="font-family: neue-montreal;">New Arrivals</p>
+    <div class="flex flex-row gap-6">
+    
+    <button class="text-xl text-white mr-10 bg-red-700 rounded-2xl px-4 py-2 active:scale-95 transition" style="font-family: neue-montreal;">View More</button>
+    </div>
+  </div>
+</div>
+
+
+ <!--cards-->
+<div class="grid grid-cols-1 gap-20 md:grid md:grid-cols-4 m-10 md:m-10  md:gap-40 md:justify-between md:items-end">
+
+
+
+<!--card 1-->
+    <div id="card1" class="h-80   bg-red-100 rounded-2xl cursor-pointer hover:shadow-xl">
+     <img src="cloth1.png" src="women dress" class="h-72 mt-7 rounded-2xl ml-20 md:ml-8 transition-transform duration-300 hover:scale-105"> 
+     <div class="flex flex-col gap-1">
+     <p class="font-bold mt-8 md:mt-2 " style="font-family: neue-montreal;">Women's Formal blouse</p>
+     <p class="text-sm" style="font-family: neue-montreal ;">LKR 3,490.00</p>
+     <button class="bg-red-700 text-sm text-white font-semibold rounded text-left w-fit mt-4 px-4 py-2 hover:text-black hover:bg-red-200 active:scale-95 transition hover:shadow-xl">Add To Cart</button>
+     </div>
+    </div>
+    
+
+<!--card 2-->
+    <div id="card1" class="h-80 mt-20 md:mt-0 bg-red-100 rounded-2xl cursor-pointer hover:shadow-xl">
+     <img src="cloth2.png" src="women dress" class="h-full rounded-2xl ml-8 md:ml-4 transition-transform duration-300 hover:scale-105">  
+     <div class="flex flex-col gap-1">
+     <p class="font-bold mt-2 " style="font-family: neue-montreal;">Girls' Frock</p>
+     <p class="text-sm" style="font-family: neue-montreal ;">LKR 5,490.00</p>
+     <button class="bg-red-700 text-sm text-white font-semibold rounded text-left w-fit mt-4 px-4 py-2 hover:text-black hover:bg-red-200 active:scale-95 transition hover:shadow-xl">Add To Cart</button>
+     </div>
+    </div>
+
+<!--card 3-->
+    <div id="card1" class="h-80 mt-20 md:mt-0 bg-red-100 rounded-2xl cursor-pointer hover:shadow-xl">
+     <img src="cloth3.png" src="women dress" class="h-72 mt-7 rounded-2xl ml-12 md:ml-8 transition-transform duration-300 hover:scale-105">  
+     <div class="flex flex-col gap-1">
+     <p class="font-bold mt-2 " style="font-family: neue-montreal;">Shalwar Printed</p>
+     <p class="text-sm" style="font-family: neue-montreal ;">LKR 7,299.00</p>
+     <button class="bg-red-700 text-sm text-white font-semibold rounded text-left w-fit mt-4 px-4 py-2 hover:text-black hover:bg-red-200 active:scale-95 transition hover:shadow-xl">Add To Cart</button>
+     </div>
+    </div>
+
+<!--card 4-->
+    <div id="card1" class="h-80 mt-20 md:mt-0  bg-red-100 rounded-2xl cursor-pointer hover:shadow-xl">
+      <img src="cloth4.png" src="women dress" class="h-72 mt-7 rounded-2xl ml-4 transition-transform duration-300 hover:scale-105"> 
+      <div class="flex flex-col gap-1">
+     <p class="font-bold mt-2 " style="font-family: neue-montreal;">Women's Formal Dress</p>
+     <p class="text-sm" style="font-family: neue-montreal ;">LKR 8,999.00</p>
+     <button class="bg-red-700 text-sm text-white font-semibold rounded text-left w-fit mt-4 px-4 py-2 hover:text-black hover:bg-red-200 active:scale-95 transition hover:shadow-xl">Add To Cart</button>
+     </div>
+    </div>
+
+<!--card 5-->
+    <div id="card1" class="h-80 mt-20 md:mt-0 bg-red-100 rounded-2xl cursor-pointer hover:shadow-xl">
+      <img src="cloth5.png" src="women dress" class="h-full rounded-2xl ml-4 transition-transform duration-300 hover:scale-105"> 
+      <div class="flex flex-col gap-1">
+     <p class="font-bold mt-2 " style="font-family: neue-montreal;">Lavender Frock</p>
+     <p class="text-sm" style="font-family: neue-montreal ;">LKR 7,990.00</p>
+     <button class="bg-red-700 text-sm text-white font-semibold rounded text-left w-fit mt-4 px-4 py-2 hover:text-black hover:bg-red-200 active:scale-95 transition hover:shadow-xl">Add To Cart</button>
+     </div>
+    </div>
+
+<!--card 6-->
+    <div id="card1" class="h-80  mt-20 md:mt-0 bg-red-100 rounded-2xl cursor-pointer hover:shadow-xl">
+     <img src="cloth6.png" src="women dress" class="h-full rounded-2xl ml-2 transition-transform duration-300 hover:scale-105">  
+     <div class="flex flex-col gap-1">
+     <p class="font-bold mt-2 " style="font-family: neue-montreal;">Girls' polkadot Dress</p>
+     <p class="text-sm" style="font-family: neue-montreal ;">LKR 3,490.00</p>
+     <button class="bg-red-700 text-sm text-white font-semibold rounded text-left w-fit mt-4 px-4 py-2 hover:text-black hover:bg-red-200 active:scale-95 transition hover:shadow-xl">Add To Cart</button>
+     </div>
+    </div>
+
+<!--card 7-->
+    <div id="card1" class="h-80 mt-20 md:mt-0  bg-red-100 rounded-2xl cursor-pointer hover:shadow-xl">
+      <img src="cloth7.png" src="women dress" class="h-full rounded-2xl ml-8 transition-transform duration-300 hover:scale-105"> 
+      <div class="flex flex-col gap-1">
+     <p class="font-bold mt-2 " style="font-family: neue-montreal;">Women's Purple Maxi</p>
+     <p class="text-sm" style="font-family: neue-montreal ;">LKR 4,999.00</p>
+     <button class="bg-red-700 text-sm text-white font-semibold rounded text-left w-fit mt-4 px-4 py-2 hover:text-black hover:bg-red-200 active:scale-95 transition hover:shadow-xl">Add To Cart</button>
+     </div>
+    </div>
+
+<!--card 8-->
+    <div id="card1" class="h-80 mt-20 md:mt-0 bg-red-100 rounded-2xl cursor-pointer hover:shadow-xl">
+     <img src="cloth8.png" src="women dress" class="h-full rounded-2xl ml-4 transition-transform duration-300 hover:scale-105">  
+     <div class="flex flex-col gap-1">
+     <p class="font-bold mt-2 " style="font-family: neue-montreal;">Boys' Suit</p>
+     <p class="text-sm" style="font-family: neue-montreal ;">LKR 9,990.00</p>
+     <button class="bg-red-700 text-sm text-white font-semibold rounded text-left w-fit mt-4 px-4 py-2 hover:text-black hover:bg-red-200 active:scale-95 transition hover:shadow-xl">Add To Cart</button>
+     </div>
+    </div>
+
+</div>
+</div>
+
+  </section>
+
+  <!--Footer-->
+
+<section class="min-h-[60vh] mt-28 md:mt-0 bg-black">
+  <div class="flex flex-col gap-6 md:flex md:flex-row justify-between items-start mx-4">
+  <div class="flex flex-col gap-3">
+    <p class="mt-2 md:mt-10 text-4xl font-bold text-red-700 " style="font-family: Cinzel Decorative;">Izini</p>
+    <p class="text-white text-left " style="font-family: neue-montreal;">Izini,retail chain takes pride in its Sri Lankan roots <br> but offers a world-class retail experience that drives <br> customer loyalty while simultaneously setting new <br>benchmarks in customer-centricity to take <br>the art of retailing to a new level.</p>
+  </div>
+
+  
+
+  <div class="flex flex-col gap-3  md:mt-10">
+    <p class="text-red-300" style="font-family: neue-montreal;">GET IN TOUCH</p>
+    <p class="text-white hover:text-red-700 cursor-pointer" style="font-family: neue-montreal;"> <i class="fa-brands fa-instagram text-xl  text-white active:scale-95 transition"></i>Instagram</p>
+    <p class="text-white hover:text-red-700 cursor-pointer" style="font-family: neue-montreal;"> <i class="fa-brands fa-facebook-square text-xl text-white active:scale-95 transition"></i>
+Facebook </p>
+    <p class="text-white hover:text-red-700 cursor-pointer" style="font-family: neue-montreal;"><i class="fa-brands fa-whatsapp text-xl text-white active:scale-95 transition"></i>WhatsApp</p>
+    <p class="text-white hover:text-red-700 cursor-pointer" style="font-family: neue-montreal;"><i class="fa-brands fa-tiktok text-xl text-white active:scale-95 transition"></i>TikTok</p>
+  </div>
+
+  <div class="flex flex-col gap-4 md:mt-10">
+    <p class="text-red-300" style="font-family: neue-montreal;">SUBSCRIBE TO NEWSLETTER</p>
+    <input type="email" id="email" name="email" placeholder="Email" class="bg-white text-red-300 px-10 py-2 rounded text-center focus:ring-2 focus:ring-red-700 transition duration-300 ease-in-out">
+    <button class="bg-red-700 px-10 py-2 rounded text-center text-black font-bold ">Subscribe</button>
+  <p class="text-white text-sm">By subscribing, you agree to receive recurring<br> automated promotional and personalized <br>marketing emails (e.g. cart reminders) <br>from us at the email used when subscribing.</p>
+  </div>
+
+  <div class="flex flex-col gap-3 md:mt-10">
+    <p class="text-red-300" style="font-family: neue-montreal;">INFORMATION</p>
+    <p class="text-white hover:text-red-700 cursor-pointer" style="font-family: neue-montreal;">FAQ</p>
+    <p class="text-white hover:text-red-700 cursor-pointer" style="font-family: neue-montreal;">About Us</p>
+    <p class="text-white hover:text-red-700 cursor-pointer" style="font-family: neue-montreal;">Privacy Policy</p>
+    <p class="text-white hover:text-red-700 cursor-pointer" style="font-family: neue-montreal;">Terms & Condition</p>
+    <p class="text-white hover:text-red-700 cursor-pointer" style="font-family: neue-montreal;"> Delivery Details</p>
+    <p class="text-white hover:text-red-700 cursor-pointer" style="font-family: neue-montreal;">Return Policy</p>
+    <p class="text-white hover:text-red-700 cursor-pointer" style="font-family: neue-montreal;">Izini Circle</p>
+    <p class="text-white hover:text-red-700 cursor-pointer" style="font-family: neue-montreal;">Store Locations</p>
+    <p class="text-white hover:text-red-700 cursor-pointer" style="font-family: neue-montreal;">Promotion</p>
+  </div>
+
+</div>
+</section>
+<script>
+     const button = document.getElementById("ham-button");
+     const menu = document.getElementById("mbmenu");
+     const icon = document.getElementById("icon");
+
+     button.addEventListener("click", () =>{
+        menu.classList.toggle("hidden");
+
+        icon.classList.toggle("fa-bars");
+        icon.classList.toggle("fa-xmark");
+     })
+</script>
+</body>
+</html>
