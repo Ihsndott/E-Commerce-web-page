@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>List Items</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.cdnfonts.com/css/pp-neue-montreal" rel="stylesheet">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="bg-[#F5D6D0]">
+
+    <nav class="min-h-[80px] bg-red-100 flex flex-row justify-between items-center">
+
+<!--logo-->
+ <div class="flex flex-row p-2">
+       <i class="fa-solid fa-star mt-3 ml-3 text-2xl text-red-700"></i>
+        <h1 class="text-4xl font-bold mt-6 text-red-700 " style="font-family: Cinzel Decorative;">Izini</h1>
+        
+  </div>
+<!--nav bar-->
+<div class="flex items-center">
+    <div id="menu" class="hidden md:flex flex-row font-bold text-black text-2xl  md:gap-10  md:mt-4 md:p-2 " style="font-family: neue-montreal;">
+       <div  class="hover:text-red-700 cursor-pointer  active:scale-95 transition">Home</div>
+       <div  class="hover:text-red-700 cursor-pointer active:scale-95 transition">New Arrivals</div>
+       <div class="hover:text-red-700 cursor-pointer  active:scale-95 transition">Women</div>
+       <div class="hover:text-red-700 cursor-pointer  active:scale-95 transition">Men</div>
+       <div class="hover:text-red-700 cursor-pointer  active:scale-95 transition">Kids</div>
+        <div class="hover:text-red-700 cursor-pointer  active:scale-95 transition">Contact Us</div>
+</div>
+</div>
+ <!--icons-->   
+<div id="icondiv" class="relative flex items-center gap-2 md:gap-6 mr-4 md:mr-8 mt-4">
+  <i class="fa fa-search text-2xl cursor-pointer  active:scale-95 transition " aria-hidden="true"></i>
+  <a href="shopping.html">
+  <i id="carticon" class="fa fa-shopping-cart  text-2xl  cursor-pointer  active:scale-95 transition" aria-hidden="true"></i></a>
+   <h4 id="num" class="absolute ml-20 text-red-700 font-bold rounded-3xl px-2 -top-2 -left-3"></h4>
+  
+  <!--Hamburger Button-->
+    <div class="md:hidden">
+    <button id="ham-button" class="text-3xl font-bold text-red-700 m-2">
+       <i id="icon"  class="fa-solid fa-bars" ></i>  
+    </button>
+    </div>
+</div>
+
+</nav>
+
+<div id="titlecart" class="flex flex-row justify-between items-center md:mr-4">
+
+    <div>
+    <h1 class="text-4xl font-bold m-12" style="font-family: Cinzel Decorative;">Shopping  Cart</h1>
+    <h4 id="cartitemsnum"></h4>
+    </div>
+    <button id="clear"  class="text-white bg-red-700 rounded-full px-4 py-2 font-semibold" style="font-family: Ubuntu;"> Clear All</button>
+</div>
+
+<div id="cartcontent" class="flex flex-row justify-between">
+
+<div id="additems">
+
+</div>
+
+<div id="summary" class="w-[400px] h-fit mt-12  rounded-xl bg-white/50 border border-gray-500  mr-20">
+     <p class="text-black font-bold p-4 text-xl" style="font-family: Ubuntu;">Order Summary</p>
+     <div class="flex flex-row justify-between mx-6" style="font-family: Ubuntu;">
+     <p>Subtotal</p>
+     <p id="subtotal">LKR 0.00</p>
+     </div>
+     <div class="flex flex-row justify-between mx-6" style="font-family: Ubuntu;">
+     <p >Discount(10%)</p>
+     <P id="discount">LKR 0.00</P>
+     </div>
+     <div class="flex flex-row justify-between mx-6 mb-4" style="font-family: Ubuntu;" >
+     <P>Shipping</P>
+     <P class="text-red-700">FREE</P>
+     </div>
+     <hr class="border-red-700 mx-4">
+     <div class="flex flex-row justify-between mx-6 mb-4 mt-4 text-xl font-semibold" style="font-family: Ubuntu;">
+      <p >Total</p>
+      <p id="tot">LKR 0.00</p>
+     </div>
+      <hr class="border-red-700 mx-4">
+      <div>
+        <button class="bg-red-700 rounded-full text-white flex items-center px-12 py-4 mt-4 ml-20 transition duration-300 active:scale-95">Proceed to Checkout</button>
+        <button class=" rounded-full text-red-700 flex items-center px-12 py-4 mt-2 ml-20 transition duration-300 active:scale-95"> ← Continue Shopping</button>
+      </div>
+
+      <div class="bg-red-700/20 w-[350px] rounded-xl m-6 p-4 flex flex-col gap-2">
+        <div >
+          <p class="flex gap-3 items-center"> <i class="fa fa-lock" aria-hidden="true"></i>Secure Checkout</p>
+        </div>
+        <div>
+          <p class="flex gap-2 items-center"> <i class="fa fa-credit-card" aria-hidden="true"></i>Multiple Payment Option</p>
+        </div>
+        <div>
+          <p class="flex gap-2 items-center"> <i class="fa fa-retweet" aria-hidden="true"></i>Free Returns</p>
+        </div>
+      </div>
+</div>
+
+</div>
+ 
+<script>
+    
+    const additems = document.getElementById("additems");
+   
+    const cart = JSON.parse(localStorage.getItem("cart")) || [];
+       
+       
+    
+
+    cart.forEach((item,index) =>{
+       
+     const adddiv = document.createElement("div");
+    
+       adddiv.innerHTML=`<div class="new flex items-center justify-between gap-4 border rounded-xl border-gray-500 py-2 bg-white/50 w-[200px] md:w-[850px] m-12 p-4">
+        <div class="flex items-center gap-4  border-gray-500 py-4">
+            <img src="${item.image}" class="bg-red-100 w-32 h-32 object-cover">
+            <div class= "ml-4">
+                <h3 class="text-black text-xl"style="font-family: neue-montreal;">${item.name}</h3>
+                <p class="text-black" style="font-family: neue-montreal;">${item.price}</p>
+            </div>
+            
+        </div>
+        <div>
+        <div class=flex flex-row gap-0 >
+            <button  onclick="decreasequantity(event, ${index})" class="decreasebtn px-4 rounded-bl rounded-tl  text-white bg-red-700">-</button>
+            <p  class="quantitynum bg-red-700 text-white" >1</p>
+          <button  onclick="increasequantity(event, ${index})" class="increasebtn px-4 bg-red-700 rounded-br text-white rounded-tr">+</button>
+        </div>
+        <div >
+             <p class="qprice text-black mt-6 text-lg font-semibold" style="font-family: neue-montreal;">${item.price}</p>
+          </div>
+          <div class=mt-4  >
+          <button id="removebutton" onclick="deleteitem(${index})" class="text-red-700 text-sm" style="font-family: neue-montreal;"><i class="fa fa-trash" aria-hidden="true"></i> Remove </button>
+            </div>
+        </div>
+        </div>`
+    ;
+       additems.append(adddiv);
+
+     });itemssubtotal()
+
+     function deleteitem(index)
+     {
+       let cart = JSON.parse(localStorage.getItem("cart")) || [];
+        cart.splice(index, 1);
+        localStorage.setItem("cart", JSON.stringify(cart));
+        location.reload();
+
+        
+     }
+     
+     
+   
+     function increasequantity(event, index)
+     {
+       const quantity = event.target.parentElement.querySelector(".quantitynum")
+       let count = Number(quantity.textContent);
+       count++;
+       quantity.textContent=count;
+       
+      const quantityprice = event.target.closest(".new").querySelector(".qprice");
+       let cart = JSON.parse(localStorage.getItem("cart")) || [];
+    
+       let itemprice = cart[index].price;
+       itemprice = Number(itemprice.replace("LKR","").replace(",","").replace(".00","").trim());
+       quantityprice.textContent= "LKR"+" " + (count* itemprice).toLocaleString()+".00";
+
+       itemssubtotal()
+       discountamount()
+       total();
+
+     }
+      
+     
+     function decreasequantity(event, index)
+     {
+      const quantity = event.target.parentElement.querySelector(".quantitynum")
+       let count = Number(quantity.textContent);
+       if(count>1){
+       count --;
+       quantity.textContent=count;
+       }
+
+        const quantityprice = event.target.closest(".new").querySelector(".qprice");
+         let cart = JSON.parse(localStorage.getItem("cart")) || [];
+        let itemprice = cart[index].price;
+       itemprice = Number(itemprice.replace("LKR","").replace(",","").replace(".00","").trim());
+       quantityprice.textContent= "LKR"+ " " + (count* itemprice).toLocaleString()+".00";
+       
+       itemssubtotal()
+       discountamount()
+       total();
+     }
+    
+     const clear = document.getElementById("clear");
+     clear.addEventListener("click",() =>{
+         document.querySelectorAll(".new").forEach(item =>{
+          item.remove();
+         });
+              localStorage.setItem("cart", JSON.stringify([]));
+
+              itemssubtotal()
+              discountamount();
+              total();
+         });
+     
+
+    
+    function itemssubtotal()
+    {
+      const subtotalall = document.getElementById("subtotal");
+       let subtotal=0;
+      
+      document.querySelectorAll(".qprice").forEach(price =>{
+        let stotal = Number(price.textContent.replace("LKR","").replace(",","").replace(".00","").trim());
+
+        subtotal=subtotal+stotal;
+
+     });
+
+        subtotalall.textContent = "LKR"  + " " + subtotal.toLocaleString() + ".00";
+        return subtotal;
+        
+    }
+     
+
+  
+   
+   function discountamount(){
+    const disamount = document.getElementById("discount");
+      
+    
+      let subtotal = itemssubtotal();
+      let discount= subtotal*0.1;
+    
+
+      disamount.textContent = "LKR"  + " " + discount.toLocaleString(undefined,{
+        minimumFractionDigits:2,
+        maximumFractionDigits:2
+      }) ; 
+           return  discount; 
+      }
+
+       function total()
+    {   
+        const totalamount = document.getElementById("tot");
+        let subtotal = itemssubtotal();
+        let discount = discountamount();
+        
+        let tot = subtotal - discount;
+
+        totalamount.textContent = "LKR" + " " + tot.toLocaleString(undefined,{
+           minimumFractionDigits:2,
+           maximumFractionDigits:2
+        });
+
+    }  
+
+    itemssubtotal() ;
+    discountamount();
+    total();
+</script>
+</body>
+</html>

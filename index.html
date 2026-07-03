@@ -12,12 +12,12 @@
 <link href="https://fonts.cdnfonts.com/css/pp-neue-montreal" rel="stylesheet">
 </head>
 <body>
-
+  
   <nav class="min-h-[80px] bg-red-100 flex flex-row justify-between items-center">
 
 <!--logo-->
  <div class="flex flex-row p-2">
-       <i class="fa-solid fa-star mt-3 ml-3 text-3xl text-red-700"></i>
+       <i class="fa-solid fa-star mt-3 ml-3 text-2xl text-red-700"></i>
         <h1 class="text-4xl font-bold mt-6 text-red-700 " style="font-family: Cinzel Decorative;">Izini</h1>
         
   </div>
@@ -33,10 +33,12 @@
 </div>
 </div>
  <!--icons-->   
-<div class="flex items-center gap-2 md:gap-6 mr-4 md:mr-8 mt-4">
+<div id="icondiv" class="relative flex items-center gap-2 md:gap-6 mr-4 md:mr-8 mt-4">
   <i class="fa fa-search text-2xl cursor-pointer  active:scale-95 transition " aria-hidden="true"></i>
-  <i class="fa fa-shopping-cart  text-2xl  cursor-pointer  active:scale-95 transition" aria-hidden="true"></i>
-
+  <a href="shopping.html">
+  <i id="carticon" class="fa fa-shopping-cart  text-2xl  cursor-pointer  active:scale-95 transition" aria-hidden="true"></i></a>
+   <h4 id="num" class="absolute ml-20 text-red-700 font-bold rounded-3xl px-2 -top-2 -left-3"></h4>
+  
   <!--Hamburger Button-->
     <div class="md:hidden">
     <button id="ham-button" class="text-3xl font-bold text-red-700 m-2">
@@ -93,22 +95,22 @@
 
 <div class="flex flex-row justify-between text-center">
   <div>
-    <i class="fa-solid fa-credit-card  ml-3 mt-20 text-2xl text-white"></i>
+    <i class="fa-solid fa-credit-card  ml-3 mt-20 text-2xl text-white animate-bounce"></i>
     <p class="text-white mt-2" style="font-family: neue-montreal;">Secure Payment</p>
     <p class="text-white text-sm" style="font-family: neue-montreal;">Your payment information is always <br>protected with safe and encrypted transactions.</p>
   </div>
   <div>
-    <i class="fa-solid fa-truck  ml-3 mt-20 text-2xl text-white"></i>
+    <i class="fa-solid fa-truck  ml-3 mt-20 text-2xl text-white animate-bounce"></i>
     <p class="text-white mt-2" style="font-family: neue-montreal;">Free Delivery</p>
     <p class="text-white  text-sm" style="font-family: neue-montreal;">Enjoy free shipping on all orders<br> with fast and reliable delivery to your doorstep.</p>
   </div>
   <div>
-    <i class="fa-solid fa-retweet  ml-3 mt-20 text-2xl text-white"></i>
+    <i class="fa-solid fa-retweet  ml-3 mt-20 text-2xl text-white animate-bounce"></i>
     <p class="text-white mt-2" style="font-family: neue-montreal;">Easy Returns</p>
     <p class="text-white  text-sm" style="font-family: neue-montreal;">Return or exchange your items easily <br>with our simple and hassle-free process.</p>
   </div>
   <div>
-    <i class="fa-solid fa-headphones  ml-3 mt-20 text-2xl text-white"></i>
+    <i class="fa-solid fa-headphones  ml-3 mt-20 text-2xl text-white animate-bounce"></i>
     <p class="text-white mt-2" style="font-family: neue-montreal;">24/7 Support</p>
     <p class="text-white  text-sm" style="font-family: neue-montreal;">Our support team is available anytime <br> to help you with your questions and needs.</p>
   </div>
@@ -170,83 +172,83 @@
 
 
 <!--card 1-->
-    <div id="card1" class="h-80   bg-red-100 rounded-2xl cursor-pointer hover:shadow-xl">
-     <img src="cloth1.png" src="women dress" class="h-72 mt-7 rounded-2xl ml-20 md:ml-8 transition-transform duration-300 hover:scale-105"> 
+    <div id="card1" class="card h-80   bg-red-100 rounded-2xl cursor-pointer hover:shadow-xl">
+     <img src="cloth1.png" src="women dress" class="image h-72 mt-7 rounded-2xl ml-20 md:ml-8 transition-transform duration-300 hover:scale-105"> 
      <div class="flex flex-col gap-1">
-     <p class="font-bold mt-8 md:mt-2 " style="font-family: neue-montreal;">Women's Formal blouse</p>
-     <p class="text-sm" style="font-family: neue-montreal ;">LKR 3,490.00</p>
-     <button class="bg-red-700 text-sm text-white font-semibold rounded text-left w-fit mt-4 px-4 py-2 hover:text-black hover:bg-red-200 active:scale-95 transition hover:shadow-xl">Add To Cart</button>
+     <p class="name font-bold mt-8 md:mt-2 " style="font-family: neue-montreal;">Women's Formal blouse</p>
+     <p class="price text-sm" style="font-family: neue-montreal ;">LKR 3,490.00</p>
+     <button class="cart  bg-red-700 text-sm text-white font-semibold rounded text-left w-fit mt-4 px-4 py-2 hover:text-black hover:bg-red-200 active:scale-95 transition hover:shadow-xl">Add To Cart</button>
      </div>
     </div>
     
 
 <!--card 2-->
-    <div id="card1" class="h-80 mt-20 md:mt-0 bg-red-100 rounded-2xl cursor-pointer hover:shadow-xl">
-     <img src="cloth2.png" src="women dress" class="h-full rounded-2xl ml-8 md:ml-4 transition-transform duration-300 hover:scale-105">  
+    <div id="card2" class="card h-80 mt-20 md:mt-0 bg-red-100 rounded-2xl cursor-pointer hover:shadow-xl">
+     <img src="cloth2.png" src="women dress" class="image h-full rounded-2xl ml-8 md:ml-4 transition-transform duration-300 hover:scale-105">  
      <div class="flex flex-col gap-1">
-     <p class="font-bold mt-2 " style="font-family: neue-montreal;">Girls' Frock</p>
-     <p class="text-sm" style="font-family: neue-montreal ;">LKR 5,490.00</p>
-     <button class="bg-red-700 text-sm text-white font-semibold rounded text-left w-fit mt-4 px-4 py-2 hover:text-black hover:bg-red-200 active:scale-95 transition hover:shadow-xl">Add To Cart</button>
+     <p class="name font-bold mt-2 " style="font-family: neue-montreal;">Girls' Frock</p>
+     <p class="price text-sm" style="font-family: neue-montreal ;">LKR 5,490.00</p>
+     <button class="cart bg-red-700 text-sm text-white font-semibold rounded text-left w-fit mt-4 px-4 py-2 hover:text-black hover:bg-red-200 active:scale-95 transition hover:shadow-xl">Add To Cart</button>
      </div>
     </div>
 
 <!--card 3-->
-    <div id="card1" class="h-80 mt-20 md:mt-0 bg-red-100 rounded-2xl cursor-pointer hover:shadow-xl">
-     <img src="cloth3.png" src="women dress" class="h-72 mt-7 rounded-2xl ml-12 md:ml-8 transition-transform duration-300 hover:scale-105">  
+    <div id="card3" class="card h-80 mt-20 md:mt-0 bg-red-100 rounded-2xl cursor-pointer hover:shadow-xl">
+     <img src="cloth3.png" src="women dress" class="image h-72 mt-7 rounded-2xl ml-12 md:ml-8 transition-transform duration-300 hover:scale-105">  
      <div class="flex flex-col gap-1">
-     <p class="font-bold mt-2 " style="font-family: neue-montreal;">Shalwar Printed</p>
-     <p class="text-sm" style="font-family: neue-montreal ;">LKR 7,299.00</p>
-     <button class="bg-red-700 text-sm text-white font-semibold rounded text-left w-fit mt-4 px-4 py-2 hover:text-black hover:bg-red-200 active:scale-95 transition hover:shadow-xl">Add To Cart</button>
+     <p class="name font-bold mt-2 " style="font-family: neue-montreal;">Shalwar Printed</p>
+     <p class="price text-sm" style="font-family: neue-montreal ;">LKR 7,299.00</p>
+     <button class="cart bg-red-700 text-sm text-white font-semibold rounded text-left w-fit mt-4 px-4 py-2 hover:text-black hover:bg-red-200 active:scale-95 transition hover:shadow-xl">Add To Cart</button>
      </div>
     </div>
 
 <!--card 4-->
-    <div id="card1" class="h-80 mt-20 md:mt-0  bg-red-100 rounded-2xl cursor-pointer hover:shadow-xl">
-      <img src="cloth4.png" src="women dress" class="h-72 mt-7 rounded-2xl ml-4 transition-transform duration-300 hover:scale-105"> 
+    <div id="card4" class="card h-80 mt-20 md:mt-0  bg-red-100 rounded-2xl cursor-pointer hover:shadow-xl">
+      <img src="cloth4.png" src="women dress" class="image h-72 mt-7 rounded-2xl ml-4 transition-transform duration-300 hover:scale-105"> 
       <div class="flex flex-col gap-1">
-     <p class="font-bold mt-2 " style="font-family: neue-montreal;">Women's Formal Dress</p>
-     <p class="text-sm" style="font-family: neue-montreal ;">LKR 8,999.00</p>
-     <button class="bg-red-700 text-sm text-white font-semibold rounded text-left w-fit mt-4 px-4 py-2 hover:text-black hover:bg-red-200 active:scale-95 transition hover:shadow-xl">Add To Cart</button>
+     <p class="name font-bold mt-2 " style="font-family: neue-montreal;">Women's Formal Dress</p>
+     <p class="price text-sm" style="font-family: neue-montreal ;">LKR 8,999.00</p>
+     <button class="cart bg-red-700 text-sm text-white font-semibold rounded text-left w-fit mt-4 px-4 py-2 hover:text-black hover:bg-red-200 active:scale-95 transition hover:shadow-xl">Add To Cart</button>
      </div>
     </div>
 
 <!--card 5-->
-    <div id="card1" class="h-80 mt-20 md:mt-0 bg-red-100 rounded-2xl cursor-pointer hover:shadow-xl">
-      <img src="cloth5.png" src="women dress" class="h-full rounded-2xl ml-4 transition-transform duration-300 hover:scale-105"> 
+    <div id="card5" class="card h-80 mt-20 md:mt-0 bg-red-100 rounded-2xl cursor-pointer hover:shadow-xl">
+      <img src="cloth5.png" src="women dress" class="image h-full rounded-2xl ml-4 transition-transform duration-300 hover:scale-105"> 
       <div class="flex flex-col gap-1">
-     <p class="font-bold mt-2 " style="font-family: neue-montreal;">Lavender Frock</p>
-     <p class="text-sm" style="font-family: neue-montreal ;">LKR 7,990.00</p>
-     <button class="bg-red-700 text-sm text-white font-semibold rounded text-left w-fit mt-4 px-4 py-2 hover:text-black hover:bg-red-200 active:scale-95 transition hover:shadow-xl">Add To Cart</button>
+     <p class="name font-bold mt-2 " style="font-family: neue-montreal;">Lavender Frock</p>
+     <p class="price text-sm" style="font-family: neue-montreal ;">LKR 7,990.00</p>
+     <button class="cart bg-red-700 text-sm text-white font-semibold rounded text-left w-fit mt-4 px-4 py-2 hover:text-black hover:bg-red-200 active:scale-95 transition hover:shadow-xl">Add To Cart</button>
      </div>
     </div>
 
 <!--card 6-->
-    <div id="card1" class="h-80  mt-20 md:mt-0 bg-red-100 rounded-2xl cursor-pointer hover:shadow-xl">
-     <img src="cloth6.png" src="women dress" class="h-full rounded-2xl ml-2 transition-transform duration-300 hover:scale-105">  
+    <div id="card6" class="card h-80  mt-20 md:mt-0 bg-red-100 rounded-2xl cursor-pointer hover:shadow-xl">
+     <img src="cloth6.png" src="women dress" class="image h-full rounded-2xl ml-2 transition-transform duration-300 hover:scale-105">  
      <div class="flex flex-col gap-1">
-     <p class="font-bold mt-2 " style="font-family: neue-montreal;">Girls' polkadot Dress</p>
-     <p class="text-sm" style="font-family: neue-montreal ;">LKR 3,490.00</p>
-     <button class="bg-red-700 text-sm text-white font-semibold rounded text-left w-fit mt-4 px-4 py-2 hover:text-black hover:bg-red-200 active:scale-95 transition hover:shadow-xl">Add To Cart</button>
+     <p id="dressname" class="name font-bold mt-2 " style="font-family: neue-montreal;">Girls' polkadot Dress</p>
+     <p class="price text-sm" style="font-family: neue-montreal ;">LKR 3,490.00</p>
+     <button class="cart bg-red-700 text-sm text-white font-semibold rounded text-left w-fit mt-4 px-4 py-2 hover:text-black hover:bg-red-200 active:scale-95 transition hover:shadow-xl">Add To Cart</button>
      </div>
     </div>
 
 <!--card 7-->
-    <div id="card1" class="h-80 mt-20 md:mt-0  bg-red-100 rounded-2xl cursor-pointer hover:shadow-xl">
-      <img src="cloth7.png" src="women dress" class="h-full rounded-2xl ml-8 transition-transform duration-300 hover:scale-105"> 
+    <div id="card7" class="card h-80 mt-20 md:mt-0  bg-red-100 rounded-2xl cursor-pointer hover:shadow-xl">
+      <img src="cloth7.png" src="women dress" class="image h-full rounded-2xl ml-8 transition-transform duration-300 hover:scale-105"> 
       <div class="flex flex-col gap-1">
-     <p class="font-bold mt-2 " style="font-family: neue-montreal;">Women's Purple Maxi</p>
-     <p class="text-sm" style="font-family: neue-montreal ;">LKR 4,999.00</p>
-     <button class="bg-red-700 text-sm text-white font-semibold rounded text-left w-fit mt-4 px-4 py-2 hover:text-black hover:bg-red-200 active:scale-95 transition hover:shadow-xl">Add To Cart</button>
+     <p class="name font-bold mt-2 " style="font-family: neue-montreal;">Women's Purple Maxi</p>
+     <p class="price text-sm" style="font-family: neue-montreal ;">LKR 4,999.00</p>
+     <button class="cart bg-red-700 text-sm text-white font-semibold rounded text-left w-fit mt-4 px-4 py-2 hover:text-black hover:bg-red-200 active:scale-95 transition hover:shadow-xl">Add To Cart</button>
      </div>
     </div>
 
 <!--card 8-->
-    <div id="card1" class="h-80 mt-20 md:mt-0 bg-red-100 rounded-2xl cursor-pointer hover:shadow-xl">
-     <img src="cloth8.png" src="women dress" class="h-full rounded-2xl ml-4 transition-transform duration-300 hover:scale-105">  
+    <div id="card8" class="card h-80 mt-20 md:mt-0 bg-red-100 rounded-2xl cursor-pointer hover:shadow-xl">
+     <img src="cloth8.png" src="women dress" class="image h-full rounded-2xl ml-4 transition-transform duration-300 hover:scale-105">  
      <div class="flex flex-col gap-1">
-     <p class="font-bold mt-2 " style="font-family: neue-montreal;">Boys' Suit</p>
-     <p class="text-sm" style="font-family: neue-montreal ;">LKR 9,990.00</p>
-     <button class="bg-red-700 text-sm text-white font-semibold rounded text-left w-fit mt-4 px-4 py-2 hover:text-black hover:bg-red-200 active:scale-95 transition hover:shadow-xl">Add To Cart</button>
+     <p class="name font-bold mt-2 " style="font-family: neue-montreal;">Boys' Suit</p>
+     <p class="price text-sm" style="font-family: neue-montreal ;">LKR 9,990.00</p>
+     <button class="cart bg-red-700 text-sm text-white font-semibold rounded text-left w-fit mt-4 px-4 py-2 hover:text-black hover:bg-red-200 active:scale-95 transition hover:shadow-xl">Add To Cart</button>
      </div>
     </div>
 
@@ -308,6 +310,57 @@ Facebook </p>
         icon.classList.toggle("fa-bars");
         icon.classList.toggle("fa-xmark");
      })
+
+     const cartbutton = document.querySelectorAll(".cart");
+     const num = document.getElementById("num");
+    
+     let count=0;
+     cartbutton.forEach(button =>{
+       button.addEventListener("click",function(){
+        
+            count++;
+            num.textContent = count;
+            localStorage.setItem("count",count);
+      });
+     });
+
+     const carticon = document.getElementById("carticon");
+
+     carticon.addEventListener("click",function(event) {
+         event.preventDefault();
+         window.open("shopping.html","_blank")
+         
+
+     })
+
+     
+     cartbutton.forEach(button => {
+      button.addEventListener("click", function() {
+        
+          const card = this.closest(".card");
+
+      const image = card.querySelector(".image").src;
+     const name = card.querySelector(".name").textContent;
+     const price = card.querySelector(".price").textContent;
+
+       let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+        cart.push({
+          image: image,
+          name: name ,
+          price: price
+        });
+
+        localStorage.setItem("cart", JSON.stringify(cart));
+
+      });
+     });
+
+
+     
+  
+ 
+    
 </script>
 </body>
 </html>
